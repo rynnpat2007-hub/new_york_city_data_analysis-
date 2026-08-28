@@ -88,6 +88,7 @@ Taken from opendata.cityofnewyork.us
 
 
 ## Project Directory
+```
 new_york_city_data_analysis/
 ├── data/
 │   ├── processed/
@@ -107,6 +108,7 @@ new_york_city_data_analysis/
 │   ├── Clean Notebook.ipynb
 │   └── Workshopping Notebook.ipynb
 └── README.md
+```
 ## Installation
 
 Install my-project with npm
