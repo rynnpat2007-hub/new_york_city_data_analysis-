@@ -41,7 +41,7 @@ Apartment Types: Only full apartment type listings are included for visualizatio
 
 Graph Scale: Graphs 2 and 3 feature a more concise look at a smaller number of ZIP codes so they limit data to the top 15 and 5 most active ZIP codes on Airbnb respectively. Graphs 1 and 4 feature a larger scale look at all of New York City, so all ZIP codes are included.
 ## Visualizations and Findings:
-Graph 1:
+Graph 1: ![Graph 1](images/graph_1)
 
 Observations: 
 * Average rent increases alongside commercial Airbnb listings
@@ -49,7 +49,7 @@ Observations:
 * Most zip codes have between 0-200 Airbnb listings, with it being rare for listings to be above 200.
 
 
-Graph 2:
+Graph 2: ![Graph 2](images/graph_2)
 
 
 Observations:
@@ -58,7 +58,7 @@ Observations:
 * The difference between Airbnb prices and rent prices decreases as Zip codes become less populated with listings. This could be explained by the fact prices for both Airbnb and apartment rents, naturally decreases in less desired neighbourhoods (this is not to contradict my analysis for graph 1 that certain luxury Zip codes have less Airbnb offerings, this trend refers to areas where both Airbnb and rent prices diminish)
 
 
-Graph 3:
+Graph 3: ![Graph 3](images/graph_3)
 
 
 Observations:
@@ -67,7 +67,7 @@ Observations:
 * An explanation for the jump in Airbnb listings is Local Law 18, which prohibits apartments from being rented on airbnb for less then 30 days (unless the seller lives with the renter, among other provisions). The law went into effect September 2023, so there could be a lagged result from hosts beginning to set longer term listings to avoid the provisions of the law.
 * While the trends increase congruently, they do so at different rates. Even though the metrics are related, number of listings is more susceptible to change than rent prices.
 
-Graph 4:
+Graph 4:![Graph 4](images/graph_4)
 
 Observations:
 * Airbnb listings consistently outpace rent prices. As hypothesized in Graph 2, this is likely caused by the fact Airbnb housing is often fully furnished and one of few properties owned by the seller, unlike a usual apartment which is empty and one of many properties owned by the landlord.
@@ -76,13 +76,14 @@ Observations:
 This Project is powered by publicly provided datasets:
 
 Taken from insideairbnb.com
-- Airbnb Data: 
+- Airbnb Data: [Inside Airbnb](https://insideairbnb.com/get-the-data/)
 
 Taken from Zillow.com
-- Zillow Data:
+- Zillow Data: [Zillow Research Data](https://www.zillow.com/research/data/)
 
 Taken from opendata.cityofnewyork.us
-- NYC ZIP Map Data:
+- NYC ZIP Map Data: [NYC Open Data Portal](https://data.cityofnewyork.us/Health/Modified-Zip-Code-Tabulation-Areas-MODZCTA-Map/5fzm-kpwv)
+
 
 
 
@@ -109,12 +110,15 @@ new_york_city_data_analysis/
 │   └── Workshopping Notebook.ipynb
 └── README.md
 ```
-## Installation
+## How to Run This Project Locally
 
-Install my-project with npm
+Follow these steps to view and run the analysis on your machine:
 
-```bash
-  npm install my-project
-  cd my-project
-```
-    
+1. **Download the Project:** Click the green **Code** button at the top right of this GitHub page, then click **Download ZIP**. Extract the folder on your computer.
+2. **Launch Jupyter:** Open your terminal or command prompt, navigate to the unzipped folder, and launch Jupyter Notebook:
+   ```bash
+   jupyter notebook
+   ```
+3. **Execute the Code:** 
+   * Open and run `notebooks/Clean Notebook.ipynb` first to see the data cleaning pipeline.
+   * Open `notebooks/Workshopping Notebook.ipynb` to view the initial drafts and visualization code.
