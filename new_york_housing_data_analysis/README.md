@@ -41,7 +41,7 @@ Apartment Types: Only full apartment type listings are included for visualizatio
 
 Graph Scale: Graphs 2 and 3 feature a more concise look at a smaller number of ZIP codes so they limit data to the top 15 and 5 most active ZIP codes on Airbnb respectively. Graphs 1 and 4 feature a larger scale look at all of New York City, so all ZIP codes are included.
 ## Visualizations and Findings:
-Graph 1: ![Graph 1](./images/graph_1)
+Graph 1:<img src="images/graph_1.png" width="800" alt="Graph 1">
 
 Observations: 
 * Average rent increases alongside commercial Airbnb listings
