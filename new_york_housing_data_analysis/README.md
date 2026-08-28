@@ -41,7 +41,7 @@ Apartment Types: Only full apartment type listings are included for visualizatio
 
 Graph Scale: Graphs 2 and 3 feature a more concise look at a smaller number of ZIP codes so they limit data to the top 15 and 5 most active ZIP codes on Airbnb respectively. Graphs 1 and 4 feature a larger scale look at all of New York City, so all ZIP codes are included.
 ## Visualizations and Findings:
-Graph 1:![Graph 1](./images/graph_1.png)
+Graph 1:![Graph 1](./Images/graph_1.png)
 
 Observations: 
 * Average rent increases alongside commercial Airbnb listings
@@ -49,7 +49,7 @@ Observations:
 * Most zip codes have between 0-200 Airbnb listings, with it being rare for listings to be above 200.
 
 
-Graph 2: ![Graph 2](./images/graph_2.png)
+Graph 2: ![Graph 2](./Images/graph_2.png)
 
 
 Observations:
@@ -58,7 +58,7 @@ Observations:
 * The difference between Airbnb prices and rent prices decreases as Zip codes become less populated with listings. This could be explained by the fact prices for both Airbnb and apartment rents, naturally decreases in less desired neighbourhoods (this is not to contradict my analysis for graph 1 that certain luxury Zip codes have less Airbnb offerings, this trend refers to areas where both Airbnb and rent prices diminish)
 
 
-Graph 3: ![Graph 3](./images/graph_3.png)
+Graph 3: ![Graph 3](./Images/graph_3.png)
 
 
 Observations:
@@ -67,7 +67,7 @@ Observations:
 * An explanation for the jump in Airbnb listings is Local Law 18, which prohibits apartments from being rented on airbnb for less then 30 days (unless the seller lives with the renter, among other provisions). The law went into effect September 2023, so there could be a lagged result from hosts beginning to set longer term listings to avoid the provisions of the law.
 * While the trends increase congruently, they do so at different rates. Even though the metrics are related, number of listings is more susceptible to change than rent prices.
 
-Graph 4:![Graph 4](./images/graph_4.png)
+Graph 4:![Graph 4](./Images/graph_4.png)
 
 Observations:
 * Airbnb listings consistently outpace rent prices. As hypothesized in Graph 2, this is likely caused by the fact Airbnb housing is often fully furnished and one of few properties owned by the seller, unlike a usual apartment which is empty and one of many properties owned by the landlord.
