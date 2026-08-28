@@ -82,7 +82,7 @@ Taken from Zillow.com
 - Zillow Data: [Zillow Research Data](https://www.zillow.com/research/data/)
 
 Taken from opendata.cityofnewyork.us
-- NYC ZIP Map Data: [NYC Open Data Portal](https://data.cityofnewyork.us/Health/Modified-Zip-Code-Tabulation-Areas-MODZCTA-Map/5fzm-kpwv)
+- NYC ZIP Map Data: [NYC Open Data Portal](https://opendata.cityofnewyork.us/)
 
 
 
