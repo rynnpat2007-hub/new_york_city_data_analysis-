@@ -67,7 +67,7 @@ Observations:
 * An explanation for the jump in Airbnb listings is Local Law 18, which prohibits apartments from being rented on airbnb for less then 30 days (unless the seller lives with the renter, among other provisions). The law went into effect September 2023, so there could be a lagged result from hosts beginning to set longer term listings to avoid the provisions of the law.
 * While the trends increase congruently, they do so at different rates. Even though the metrics are related, number of listings is more susceptible to change than rent prices.
 
-Graph 4:![Graph 4](images/graph_4)
+Graph 4:![Graph 4](images/graph_4.png)
 
 Observations:
 * Airbnb listings consistently outpace rent prices. As hypothesized in Graph 2, this is likely caused by the fact Airbnb housing is often fully furnished and one of few properties owned by the seller, unlike a usual apartment which is empty and one of many properties owned by the landlord.
@@ -101,14 +101,15 @@ new_york_city_data_analysis/
 │   │   ├── 
 │   │   └── zillow_rent_index
 ├── images/
-│   ├── graph 1
-│   ├── graph 2
-│   ├── graph 3
-│   └── graph 4
+│   ├── graph_1
+│   ├── graph_2
+│   ├── graph_3
+│   └── graph_4
 ├── notebooks/
 │   ├── Clean Notebook.ipynb
 │   └── Workshopping Notebook.ipynb
-└── README.md
+├── README.md
+└── requirements
 ```
 ## How to Run This Project Locally
 
