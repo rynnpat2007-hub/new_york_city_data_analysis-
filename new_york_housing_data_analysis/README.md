@@ -73,10 +73,10 @@ Observations:
 * Airbnb listings consistently outpace rent prices. As hypothesized in Graph 2, this is likely caused by the fact Airbnb housing is often fully furnished and one of few properties owned by the seller, unlike a usual apartment which is empty and one of many properties owned by the landlord.
 * There is a line of higher priced (relative to average rents) Airbnb listings in Manhattan and Brooklyn. This is emblematic of the two areas being particularly in demand areas to live, causing them to have the most expensive Airbnb listings.
 ## Data Sources and Acknowledgements
-This Project is powered by publically provided datasets:
+This Project is powered by publicly provided datasets:
 
 Taken from insideairbnb.com
-- Airbnb Data:
+- Airbnb Data: 
 
 Taken from Zillow.com
 - Zillow Data:
